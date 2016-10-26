@@ -74,3 +74,37 @@ video
 |avg_frame_rate|视频平均帧率|
 |width|视频分辨率宽|
 |height|视频分辨率高|
+
+* 视频转码信息
+
+* 视频封面信息
+
+```php
+[thumbnails] => Array
+        (
+            [urls] => Array
+                (
+                    [0] => http://oepsvorh4.cvoda.com/aWYtZGlhbmJvOnFpbml1Lm1wNA==_thumbnails_000001.jpg
+                    [1] => http://oepsvorh4.cvoda.com/aWYtZGlhbmJvOnFpbml1Lm1wNA==_thumbnails_000002.jpg
+                    [2] => http://oepsvorh4.cvoda.com/aWYtZGlhbmJvOnFpbml1Lm1wNA==_thumbnails_000003.jpg
+                    [3] => http://oepsvorh4.cvoda.com/aWYtZGlhbmJvOnFpbml1Lm1wNA==_thumbnails_000004.jpg
+                    [4] => http://oepsvorh4.cvoda.com/aWYtZGlhbmJvOnFpbml1Lm1wNA==_thumbnails_000005.jpg
+                    [5] => http://oepsvorh4.cvoda.com/aWYtZGlhbmJvOnFpbml1Lm1wNA==_thumbnails_000006.jpg
+                    [6] => http://oepsvorh4.cvoda.com/aWYtZGlhbmJvOnFpbml1Lm1wNA==_thumbnails_000007.jpg
+                    [7] => http://oepsvorh4.cvoda.com/aWYtZGlhbmJvOnFpbml1Lm1wNA==_thumbnails_000008.jpg
+                    [8] => http://oepsvorh4.cvoda.com/aWYtZGlhbmJvOnFpbml1Lm1wNA==_thumbnails_000009.jpg
+                    [9] => http://oepsvorh4.cvoda.com/aWYtZGlhbmJvOnFpbml1Lm1wNA==_thumbnails_000010.jpg
+                )
+
+            [active] => 1
+        )
+```
+
+视频封面主要是给播放器使用的，用来提示视频的播放内容用途，视频文件上传之后，会在不同的时间偏移位置截取多张图片，可以选择其中的一张作为视频的封面。
+
+|属性|描述|
+|---|----|
+|urls|截图的视频封面的链接列表|
+|active|当前作为封面的文件链接索引|
+
+* 视频其他信息
