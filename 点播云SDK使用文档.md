@@ -76,6 +76,25 @@ video
 |height|视频分辨率高|
 
 * 视频转码信息
+ 
+```php
+[transcoding] => Array
+        (
+            [0] => Array
+                (
+                    [transset_id] => q00020001
+                    [transset_name] => HLS
+                    [transconf_id] => q00020000
+                    [transconf_name] => 标清
+                    [format] => hls
+                    [status] => succeed
+                    [url] => http://oepsvorh4.cvoda.com/aWYtZGlhbmJvOnFpbml1Lm1wNA==_q00020001.m3u8
+                )
+
+        )
+```
+
+转码信息是指在将文件上传到点播云空间之后，自动触发的转码操作。
 
 * 视频封面信息
 
