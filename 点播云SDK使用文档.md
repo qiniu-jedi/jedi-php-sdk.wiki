@@ -4,7 +4,7 @@
 
 # 概念
 
-* 视频
+* 视频基本信息
 
 点播云主要解决的是视频的上传，转码，加水印等功能。其中关于视频，我们需要了解相关的一些概念。在七牛点播云系统中，一个视频的基本属性有 key ，name，tags，description，size，creation_time，modification_time，分为代表以下含义：
 
@@ -17,3 +17,39 @@
 |size|视频文件的大小，单位字节|
 |creation_time|视频文件的创建时间|
 |modification_time|视频文件的最后修改时间|
+
+* 视频格式信息
+
+视频的格式信息主要是指视频文件中音频数据和视频数据的码率，编码格式，分辨率等信息，主要有如下一些内容：
+
+```php
+[avinfo] => Array
+        (
+            [format] => Array
+                (
+                    [duration] => 182.633333
+                    [format_long_name] => QuickTime / MOV
+                )
+
+            [audio] => Array
+                (
+                    [bit_rate] => 131482
+                    [codec_name] => aac
+                    [sample_rate] => 48000
+                )
+
+            [video] => Array
+                (
+                    [bit_rate] => 984019
+                    [codec_name] => h264
+                    [avg_frame_rate] => 633750/25339
+                    [width] => 1920
+                    [height] => 1080
+                )
+
+        )
+```
+
+|属性|描述|
+|----|----|
+|
